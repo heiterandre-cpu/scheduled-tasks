@@ -44,6 +44,7 @@ import datetime as dt
 import pandas
 import random
 import smtplib
+import os
 
 my_email = "naginipython26@gmail.com"
 my_pw = "dabxpbweofqgycfe"
