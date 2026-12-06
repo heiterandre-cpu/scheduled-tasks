@@ -46,13 +46,13 @@ import random
 import smtplib
 import os
 
-#my_email = "naginipython26@gmail.com"
-#my_pw = "dabxpbweofqgycfe"
-#smtp = "smtp.gmail.com"
-#recipient = my_email
+
+smtp = "smtp.gmail.com"
+
 
 MY_EMAIL = os.environ.get("MY_EMAIL")
 MY_PASSWORD = os.environ.get("MY_PASSWORD")
+recipient = MY_EMAIL
 
 
 now = dt.datetime.now()
